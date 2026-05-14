@@ -1,0 +1,11 @@
+services:
+  anz-frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: anz-frontend
+    ports:
+      - "8132:8132"
+    env_file:
+      - .env
+    restart: always
